@@ -686,13 +686,6 @@ npm run build
 
 Output will be in the `dist/` folder, ready to deploy to any static hosting (Vercel, Netlify, GitHub Pages, etc.).
 
-### Demo Credentials
-
-| Role | Username | Password |
-|---|---|---|
-| Admin | `admin` | `admin123` |
-| Receptionist | `receptionist` | `receptionist123` |
-
 ### Backend
 The backend (Supabase Edge Function) is already deployed and live. The `projectId` and `publicAnonKey` in `src/utils/supabase/info.tsx` point to the live Supabase project. No backend setup is required to run the frontend.
 
